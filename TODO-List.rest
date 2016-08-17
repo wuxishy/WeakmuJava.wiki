@@ -5,5 +5,7 @@ The following things are not supported:
 * Synchronized Statements
 * Casting
 * Labels
+* Array Access (in progress)
+* Short-cut increment and decrement (in progress)
 * Return Statements (in progress)
 * Field Access (in progress)
